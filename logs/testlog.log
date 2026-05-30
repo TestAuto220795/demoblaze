@@ -1,0 +1,6 @@
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@3b90a30a: 116 ms
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@3bae64d0: 33 ms
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@46d567cb: 20 ms
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@373f7450: 34 ms
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2c768ada: 15 ms
+2026-05-24 20:27:04 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@c1fca2a: 1 ms
